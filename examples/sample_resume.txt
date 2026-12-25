@@ -1,0 +1,19 @@
+Priya Sharma
+priya.sharma@example.com | +91 98765 43210
+Full Stack Developer with 4 years of professional experience
+
+SKILLS
+React, Node.js, TypeScript, PostgreSQL, Docker, Git, REST API
+
+EXPERIENCE
+Software Developer, Example Labs
+- Built and maintained customer dashboards used every day by support teams.
+
+PROJECTS
+Library Management System - a web app for tracking loans and returns
+- Designed the PostgreSQL schema.
+Campus Events App | React Native
+- Sent reminders to students before each event.
+
+ACHIEVEMENTS
+Winner, State Level Hackathon

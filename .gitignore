@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+*.db
+*.log
+
+# Real resumes are personal data
+*.pdf
+*.docx
+
+# Earlier prototypes, kept locally
+legacy/
